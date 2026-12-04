@@ -1,0 +1,31 @@
+Neighborhood,PropertyType,Bedrooms,Bathrooms,SizeSqFt,AnnualRentAED
+Dubai Marina,Apartment,1,1,750,85000
+Dubai Marina,Apartment,2,2,1100,125000
+Dubai Marina,Apartment,3,3,1650,185000
+Jumeirah Village Circle (JVC),Apartment,1,1,700,62000
+Jumeirah Village Circle (JVC),Apartment,2,2,1050,88000
+Jumeirah Village Circle (JVC),Townhouse,3,3,1800,145000
+Downtown Dubai,Apartment,1,1,800,110000
+Downtown Dubai,Apartment,2,2,1250,175000
+Downtown Dubai,Apartment,3,3,1900,260000
+Business Bay,Apartment,1,1,780,95000
+Business Bay,Apartment,2,2,1200,145000
+Business Bay,Apartment,3,3,1800,220000
+Deira,Apartment,1,1,650,48000
+Deira,Apartment,2,2,950,68000
+Deira,Apartment,3,2,1350,92000
+Al Barsha,Apartment,1,1,720,65000
+Al Barsha,Apartment,2,2,1100,95000
+Al Barsha,Villa,3,4,2200,175000
+Dubai Marina,Apartment,1,1,680,79000
+Dubai Marina,Apartment,2,2,980,118000
+Jumeirah Village Circle (JVC),Apartment,1,1,650,60000
+Jumeirah Village Circle (JVC),Apartment,2,2,950,82000
+Downtown Dubai,Apartment,1,1,730,105000
+Downtown Dubai,Apartment,2,2,1180,168000
+Business Bay,Apartment,1,1,720,90000
+Business Bay,Apartment,2,2,1150,138000
+Deira,Apartment,1,1,600,45000
+Deira,Apartment,2,2,900,65000
+Al Barsha,Apartment,1,1,690,63000
+Al Barsha,Apartment,2,2,1020,90000
